@@ -1,13 +1,13 @@
 {
  "version": 2,
- "date": "2026-11-28",
- "generated": "2026-11-28T02:20:00+08:00",
+ "date": "2026-11-30",
+ "generated": "2026-11-30T01:25:00+08:00",
  "status": "reviewed",
- "status_note": "已由 Claude 與 GPT 交叉查證",
+ "status_note": "Claude 查無 11/30 已查證的雙北公開活動；GPT 審查 PASS（活動留空、天氣為 Open-Meteo 數值預報估計，GPT 未獨立核驗氣象數據）",
  "weather": {
-  "text": "雙北降雨機會低，15–23 度",
+  "text": "雙北降雨機會低，15–26 度",
   "rain": "降雨機會低",
-  "temp": "15–23°",
+  "temp": "15–26°",
   "slots": [
    {
     "t": "白天",
@@ -23,53 +23,8 @@
   "conf": "估（數值模式）",
   "src": "Open-Meteo 數值預報（保底版）"
  },
- "peaks": [
-  {
-   "id": "P1",
-   "kind": "活動資訊",
-   "start": "18:00",
-   "end": "18:00",
-   "title": "MAMAMOO 演唱會",
-   "place": "台北小巨蛋",
-   "areas": [
-    "松山"
-   ],
-   "nav": "台北小巨蛋",
-   "fact": "MAMAMOO 台北場 11/28（六）18:00 於台北小巨蛋開演",
-   "src_name": "HK01",
-   "src_url": "https://global.hk01.com/众乐迷/60390177/mamamoo演唱会2026台北-门票攻略-购票连结-座位表",
-   "src_excerpt": "演唱会日期：2026 年11月 28日（六）、11月29日（日） 演唱会时间：6PM（六）/3PM（日） 演唱会地点：台北小巨蛋",
-   "published_at": "2026-09",
-   "event_date": "2026-11-28",
-   "conf": "已查證"
-  }
- ],
- "upcoming": [
-  {
-   "date": "2026-11-28",
-   "text": "九合一選舉投票 08:00–16:00",
-   "src_name": "中選會",
-   "src_url": "https://www.ey.gov.tw/File/353306FCE9CBA968?A=C",
-   "src_excerpt": "115年11月28日（星期六） 上午8時至下午4時",
-   "conf": "已查證"
-  },
-  {
-   "date": "2026-11-28",
-   "text": "高鐵 11/28 中午12點前加開8班全車自由座列車（南下4班、北上4班；商務車廂除外）",
-   "src_name": "台灣高鐵",
-   "src_url": "https://www.thsrc.com.tw/ArticleContent/e3f09805-2f5a-4f57-ae40-d5751e5128cd",
-   "src_excerpt": "11/28並首次在週六中午 12時以前，加開多達8班（南下4班、北上4班）全車自由座列車（商務車廂除外）",
-   "conf": "已查證"
-  },
-  {
-   "date": "2026-11-29",
-   "text": "MAMAMOO 台北小巨蛋 15:00 開演",
-   "src_name": "HK01",
-   "src_url": "https://global.hk01.com/众乐迷/60390177/mamamoo演唱会2026台北-门票攻略-购票连结-座位表",
-   "src_excerpt": "演唱会时间：6PM（六）/3PM（日）",
-   "conf": "已查證"
-  }
- ],
+ "peaks": [],
+ "upcoming": [],
  "venues": [
   {
    "id": "tmc",
@@ -90,7 +45,7 @@
  ],
  "review": {
   "by": "Claude×GPT",
-  "at": "2026-11-28T02:20:00+08:00",
-  "result": "PASS 5／刪除 0（第一輪 PASS 2、REVISE 3，修正後複審全 PASS）"
+  "at": "2026-11-30T01:24:00+08:00",
+  "result": "GPT PASS：活動 0 筆，只發天氣（標「估」）"
  }
 }
