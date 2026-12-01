@@ -1,13 +1,13 @@
 {
  "version": 2,
- "date": "2026-11-30",
- "generated": "2026-11-30T01:25:00+08:00",
+ "date": "2026-12-01",
+ "generated": "2026-12-01T15:40:00+08:00",
  "status": "reviewed",
- "status_note": "Claude 查無 11/30 已查證的雙北公開活動；GPT 審查 PASS（活動留空、天氣為 Open-Meteo 數值預報估計，GPT 未獨立核驗氣象數據）",
+ "status_note": "凌晨自動排程失敗，15:40 補發。Claude 查無 12/1 雙北已查證的公開活動；GPT 審查 PASS。劉若英開演時間 GPT 稱 18:30，Claude 未能自行查證，維持「依主辦公告」",
  "weather": {
-  "text": "雙北降雨機會低，15–26 度",
+  "text": "雙北降雨機會低，14–27 度",
   "rain": "降雨機會低",
-  "temp": "15–26°",
+  "temp": "14–27°",
   "slots": [
    {
     "t": "白天",
@@ -24,7 +24,20 @@
   "src": "Open-Meteo 數值預報（保底版）"
  },
  "peaks": [],
- "upcoming": [],
+ "upcoming": [
+  {
+   "date": "2026-12-05",
+   "text": "劉若英《飛行日》台北小巨蛋（開演時間依主辦公告）",
+   "src_name": "風傳媒",
+   "src_url": "https://www.storm.mg/lifestyle/11186635"
+  },
+  {
+   "date": "2026-12-06",
+   "text": "阿信個人演唱會 台北小巨蛋 19:00 開演",
+   "src_name": "風傳媒",
+   "src_url": "https://www.storm.mg/lifestyle/11186635"
+  }
+ ],
  "venues": [
   {
    "id": "tmc",
@@ -45,7 +58,7 @@
  ],
  "review": {
   "by": "Claude×GPT",
-  "at": "2026-11-30T01:24:00+08:00",
-  "result": "GPT PASS：活動 0 筆，只發天氣（標「估」）"
+  "at": "2026-12-01T15:35:00+08:00",
+  "result": "GPT PASS：今日 0 筆，接下來 2 筆附來源"
  }
 }
