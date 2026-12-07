@@ -2,13 +2,13 @@
  "version": 1,
  "kind": "fallback",
  "date": "2026-12-07",
- "generated": "2026-12-07T07:39:33+08:00",
+ "generated": "2026-12-07T11:25:41+08:00",
  "status": "fallback",
  "status_note": "今日熱區預報尚未發布，只顯示天氣",
  "weather": {
-  "text": "雙北降雨機會低，21–31 度",
+  "text": "雙北降雨機會低，22–31 度",
   "rain": "降雨機會低",
-  "temp": "21–31°",
+  "temp": "22–31°",
   "slots": [
    {
     "t": "白天",
