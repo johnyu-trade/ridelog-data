@@ -2,7 +2,7 @@
  "version": 1,
  "kind": "fallback",
  "date": "2026-12-10",
- "generated": "2026-12-10T02:22:56+08:00",
+ "generated": "2026-12-10T15:10:35+08:00",
  "status": "fallback",
  "status_note": "今日熱區預報尚未發布，只顯示天氣",
  "weather": {
@@ -17,8 +17,8 @@
    },
    {
     "t": "晚上",
-    "tp": 37,
-    "nt": 37
+    "tp": 41,
+    "nt": 41
    }
   ],
   "conf": "估（數值模式）",
